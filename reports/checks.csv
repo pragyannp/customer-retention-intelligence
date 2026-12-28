@@ -1,0 +1,16 @@
+check,rows
+Rows in the first table,100000
+Rows in the second table,100000
+Customers in both,100000
+Customers who stand there twice,0
+Handset older than the contract by more than a month,0
+Handset with a negative age,133
+Handset without an age,1
+Negative bill,5
+No bill and no minutes,357
+No comparison with three months ago,891
+No half-year average,2839
+No household answers,22079
+Number of cars unknown,49366
+Income unknown,25436
+Contract shorter than six months,0

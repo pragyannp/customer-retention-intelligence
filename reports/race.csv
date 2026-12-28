@@ -1,0 +1,51 @@
+model,fold,auc,log loss
+A count by age of contract and handset,0,0.617778,0.670633
+A count by age of contract and handset,1,0.626377,0.66621
+A count by age of contract and handset,2,0.619299,0.669156
+A count by age of contract and handset,3,0.618715,0.669269
+A count by age of contract and handset,4,0.624051,0.667836
+Logistic regression,0,0.6697,0.647737
+Logistic regression,1,0.67943,0.642138
+Logistic regression,2,0.676031,0.644608
+Logistic regression,3,0.669818,0.64742
+Logistic regression,4,0.667981,0.648297
+Cox with two clocks,0,0.669642,0.647734
+Cox with two clocks,1,0.680442,0.64175
+Cox with two clocks,2,0.677006,0.644456
+Cox with two clocks,3,0.669913,0.647392
+Cox with two clocks,4,0.668435,0.648341
+Cox with two clocks and splines,0,0.678072,0.642674
+Cox with two clocks and splines,1,0.687328,0.637066
+Cox with two clocks and splines,2,0.688394,0.637451
+Cox with two clocks and splines,3,0.680816,0.640778
+Cox with two clocks and splines,4,0.676956,0.643335
+Random forest,0,0.685553,0.637698
+Random forest,1,0.695615,0.632452
+Random forest,2,0.69659,0.631717
+Random forest,3,0.692669,0.633594
+Random forest,4,0.680961,0.638846
+Neural network,0,0.67655,0.645033
+Neural network,1,0.684588,0.638752
+Neural network,2,0.68541,0.638126
+Neural network,3,0.673597,0.644582
+Neural network,4,0.672001,0.645792
+Boosted trees (XGBoost),0,0.696583,0.630252
+Boosted trees (XGBoost),1,0.705413,0.623777
+Boosted trees (XGBoost),2,0.706282,0.623744
+Boosted trees (XGBoost),3,0.70254,0.62512
+Boosted trees (XGBoost),4,0.69084,0.63257
+Boosted Cox,0,0.696029,0.630354
+Boosted Cox,1,0.705841,0.623645
+Boosted Cox,2,0.70564,0.624107
+Boosted Cox,3,0.701227,0.625753
+Boosted Cox,4,0.689978,0.632796
+Cox with an ordinary kernel,0,0.684857,0.637961
+Cox with an ordinary kernel,1,0.695634,0.632133
+Cox with an ordinary kernel,2,0.694457,0.632738
+Cox with an ordinary kernel,3,0.689458,0.635471
+Cox with an ordinary kernel,4,0.684018,0.638723
+Cox with the feature machine,0,0.686565,0.636346
+Cox with the feature machine,1,0.697688,0.630367
+Cox with the feature machine,2,0.697248,0.6304
+Cox with the feature machine,3,0.69224,0.633087
+Cox with the feature machine,4,0.684077,0.638369

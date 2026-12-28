@@ -1,0 +1,21 @@
+model,psi,contacted,earns
+Cox with the feature machine,0.6,0.0805738,20975.6
+Cox with the feature machine,0.7,0.0424016,10854.9
+Cox with the feature machine,0.8,0.0158704,3572.5
+Cox with the feature machine,0.9,0.002665,-15.1035
+Cox with the feature machine,0.928929,0.00073046,30.2418
+Boosted Cox,0.6,0.0810546,22583.6
+Boosted Cox,0.7,0.0448518,10835.1
+Boosted Cox,0.8,0.0164002,3900.34
+Boosted Cox,0.9,0.00236953,116.697
+Boosted Cox,0.928929,0.000621208,68.0125
+Cox with two clocks,0.6,0.0701289,18566.6
+Cox with two clocks,0.7,0.0374613,6598.43
+Cox with two clocks,0.8,0.0147704,999.495
+Cox with two clocks,0.9,0.00185354,94.7678
+Cox with two clocks,0.928929,0.000809445,-136.636
+Logistic regression,0.6,0.0703719,18076.1
+Logistic regression,0.7,0.0376294,6233.53
+Logistic regression,0.8,0.0147522,718.849
+Logistic regression,0.9,0.00174227,48.5587
+Logistic regression,0.928929,0.00080541,-156.11

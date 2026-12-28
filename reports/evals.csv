@@ -1,0 +1,14 @@
+eval,value,sign,limit,if it fails,passed
+"Forbidden questions among the inputs (family, children, origin)",0,<=,0,release,True
+AUC on unseen customers,0.689567,>=,0.68,release,True
+"AUC won against the plain Cox model, lower end of the range",0.017827,>=,0.01,release,True
+"Leavers in the riskiest tenth, times the average",2.66965,>=,1.8,release,True
+Worst AUC in any group of customers,0.634467,>=,0.6,release,True
+Gap between promised and real shares,0.0141434,<=,0.015,level,True
+Largest gap in any group of customers,0.011599,<=,0.04,level,True
+Learning part and exam look alike (largest PSI),0.00123874,<=,0.1,level,True
+The rule from the costs earns more than asking nobody,3572.5,>=,0,offer,True
+The rule from the costs against the best single cut,3418.11,>=,0,offer,True
+"Effect ranking beats risk ranking (women's e-mail, lower end)",0.465875,>=,0,offer,True
+Qini of the causal machine is above drawing lots,0.518329,>=,0,offer,True
+CVaR isn't below VaR,12350,>=,0,release,True

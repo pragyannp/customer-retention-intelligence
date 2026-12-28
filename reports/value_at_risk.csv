@@ -1,0 +1,6 @@
+case,average,spread,VaR,CVaR,left
+Luck alone,3.13624e+06,26488.4,3.17977e+06,3.19212e+06,21208.2
+and doubt about the model,3.10737e+06,41460.2,3.17736e+06,3.1958e+06,20957.2
+and the weather,3.08935e+06,682285,4.32029e+06,4.71845e+06,20784.8
+"all three, with offers as good as hoped",3.10688e+06,674995,4.32184e+06,4.72107e+06,20685.5
+"all three, with offers as good as measured",3.09006e+06,682083,4.32026e+06,4.71879e+06,20783.4

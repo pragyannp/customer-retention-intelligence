@@ -1,0 +1,65 @@
+question,auc alone,more means,missing,group
+handset_age,0.573422,leaves,0,The handset
+handset_price,0.557729,stays,0.00825,The handset
+minutes_against_life,0.550054,stays,0,Where it is going
+minutes_now,0.549372,stays,0,Where it is going
+handsets_per_year,0.548855,stays,1.66667e-05,The handset
+price_per_minute,0.546457,leaves,0,The bill
+plan,0.543173,stays,0.00361667,The bill
+handset_share,0.542133,leaves,0,The handset
+minutes,0.539789,stays,0.00361667,How much they talk
+completed,0.534647,stays,0,How much they talk
+completed_voice,0.534501,stays,0,How much they talk
+minutes_3,0.534183,stays,0,How much they talk
+minutes_trend,0.533937,stays,0,Where it is going
+off_peak,0.533818,stays,0,How much they talk
+attempted,0.532807,stays,0,How much they talk
+months_before_handset,0.532785,stays,0,The handset
+placed,0.532664,stays,0,How much they talk
+plan_share,0.532659,stays,0,The bill
+peak,0.532428,stays,0,How much they talk
+help_calls,0.529436,stays,0,Network and help line
+minutes_change,0.528582,stays,0.00886667,Where it is going
+help_minutes,0.528343,stays,0,Network and help line
+calls_3,0.52725,stays,0,How much they talk
+help_share,0.526211,stays,0.00361667,Network and help line
+received,0.526201,stays,0,How much they talk
+minutes_6,0.524743,stays,0.0282167,How much they talk
+lines,0.52359,leaves,0,The household
+contract_age,0.523383,leaves,0,The contract
+short_calls,0.523131,stays,0,How much they talk
+years_at_address,0.520556,stays,0.3019,The household
+waiting,0.519474,stays,0,How much they talk
+bill_adjusted,0.51907,leaves,0,The bill
+bill_total,0.518855,leaves,0,The bill
+failed,0.51879,stays,0,Network and help line
+calls_6,0.518101,stays,0.0282167,How much they talk
+bill_against_life,0.517912,stays,0,The bill
+three_way,0.51789,stays,0,How much they talk
+lines_active_share,0.517052,stays,0,The household
+bill,0.515411,stays,0.00361667,The bill
+wireless_share,0.515123,stays,0,Where it is going
+overage_share,0.513653,leaves,0,The bill
+received_share,0.512569,stays,0,Where it is going
+lines_active,0.512464,leaves,0,The household
+calls_total,0.512434,leaves,0,How much they talk
+overage_minutes,0.511187,leaves,0.00361667,The bill
+directory,0.510666,stays,0.00361667,How much they talk
+data_share,0.509314,stays,0,Where it is going
+dropped_share,0.508482,leaves,0,Network and help line
+unanswered_share,0.508265,stays,0,Network and help line
+minutes_life,0.507881,stays,0,How much they talk
+minutes_total,0.507673,leaves,0,How much they talk
+blocked_share,0.506506,stays,0,Network and help line
+bill_trend,0.505593,leaves,0,The bill
+income,0.505158,leaves,0.2543,The household
+models_per_handset,0.50434,leaves,1.66667e-05,The handset
+bill_change,0.504297,stays,0.00886667,The bill
+adults,0.504149,stays,0.229717,The household
+failed_share,0.504052,leaves,0,Network and help line
+roaming,0.503557,stays,0.00361667,The bill
+calls_life,0.503124,stays,0,How much they talk
+bill_life,0.502013,stays,0,The bill
+peak_share,0.50099,stays,0,Where it is going
+forwarded,0.500677,stays,0,How much they talk
+cars,0.500487,stays,0.493617,The household

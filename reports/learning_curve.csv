@@ -1,0 +1,43 @@
+customers,turn,model,auc,log loss,try
+1000,0,Cox with the feature machine,0.625585,0.679605,2
+1000,0,Cox with two clocks,0.611494,0.687684,1
+1000,0,Boosted Cox,0.63083,0.664645,2
+1000,1,Cox with the feature machine,0.625751,0.680614,2
+1000,1,Cox with two clocks,0.612057,0.691327,1
+1000,1,Boosted Cox,0.629196,0.667805,1
+1000,2,Cox with the feature machine,0.622582,0.680018,2
+1000,2,Cox with two clocks,0.613176,0.687586,1
+1000,2,Boosted Cox,0.614589,0.672841,2
+1000,3,Cox with the feature machine,0.615408,0.684337,2
+1000,3,Cox with two clocks,0.606897,0.690898,1
+1000,3,Boosted Cox,0.630517,0.664515,0
+1000,4,Cox with the feature machine,0.623463,0.684943,2
+1000,4,Cox with two clocks,0.61246,0.693856,1
+1000,4,Boosted Cox,0.634086,0.664717,4
+3000,0,Cox with the feature machine,0.644056,0.663136,2
+3000,0,Cox with two clocks,0.631937,0.670358,1
+3000,0,Boosted Cox,0.650713,0.656402,0
+3000,1,Cox with the feature machine,0.641637,0.6667,3
+3000,1,Cox with two clocks,0.639468,0.670921,1
+3000,1,Boosted Cox,0.651997,0.65608,2
+3000,2,Cox with the feature machine,0.64289,0.663139,3
+3000,2,Cox with two clocks,0.634762,0.672587,1
+3000,2,Boosted Cox,0.653756,0.654721,2
+3000,3,Cox with the feature machine,0.638216,0.664239,3
+3000,3,Cox with two clocks,0.631469,0.670625,1
+3000,3,Boosted Cox,0.650487,0.655439,2
+10000,0,Cox with the feature machine,0.660779,0.652694,2
+10000,0,Cox with two clocks,0.646639,0.66074,1
+10000,0,Boosted Cox,0.669636,0.646317,0
+10000,1,Cox with the feature machine,0.661462,0.651823,3
+10000,1,Cox with two clocks,0.653541,0.658288,1
+10000,1,Boosted Cox,0.669768,0.645855,0
+10000,2,Cox with the feature machine,0.670264,0.647793,2
+10000,2,Cox with two clocks,0.654955,0.657677,1
+10000,2,Boosted Cox,0.675545,0.642429,0
+30000,0,Cox with the feature machine,0.680386,0.641135,1
+30000,0,Cox with two clocks,0.658159,0.65494,1
+30000,0,Boosted Cox,0.687032,0.635473,0
+60000,0,Cox with the feature machine,0.686669,0.637094,0
+60000,0,Cox with two clocks,0.661967,0.65232,1
+60000,0,Boosted Cox,0.696732,0.629582,0

@@ -1,0 +1,28 @@
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -r requirements.txt && pip install --no-deps -e . && pip install pytest httpx ruff
+      - run: ruff check .
+      - run: pytest -q --tb=short 2>&1 | tee tests.log          # on an invented small world, so that nothing has to be downloaded
+        shell: bash
+      - name: Show the end of the log if a test fails
+        if: failure()
+        shell: bash
+        run: echo "::error title=tests::$(tail -c 5000 tests.log | sed 's/%/%25/g; s/\r//g' | awk '{printf "%s%%0A", $0}')"
+      - run: python -m retention_intelligence evals   # a desk that fails them turns this check red
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t retention-intelligence .

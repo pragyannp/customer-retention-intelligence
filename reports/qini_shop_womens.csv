@@ -1,0 +1,8 @@
+model,qini,low,high,better than lots,first third,last third,offers that keep 85%
+Causal feature machine,0.672482,0.518329,0.857773,1,0.0699352,0.0143794,0.53
+Straight line (R-learner),0.719453,0.56203,0.908236,1,0.0722161,0.01148,0.535
+Two boosted models (T-learner),0.586357,0.40743,0.794483,1,0.0659614,0.022474,0.705
+Crossed boosted models (X-learner),0.646505,0.487675,0.842467,1,0.0673637,0.014903,0.53
+Causal forest (R-learner),0.6489,0.485946,0.839047,1,0.0773669,0.0215205,0.57
+Qini-based uplift regression,0.657855,0.461084,0.843575,1,0.0655048,0.00969225,0.53
+Risk alone,-0.00361106,-0.173679,0.200666,0.5275,0.0449252,0.0452548,0.865

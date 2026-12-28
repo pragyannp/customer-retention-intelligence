@@ -1,0 +1,203 @@
+{
+ "data": {
+  "customers": 100000,
+  "left in the sample": 0.49562,
+  "left in the world": 0.02,
+  "log r": 3.8742865155850486,
+  "numbers": 64,
+  "yes or no": 18,
+  "words": 8,
+  "learn": 60000,
+  "set": 20000,
+  "exam": 20000
+ },
+ "airline": {
+  "members": 16737,
+  "left": 2067,
+  "left in month 8": 1048,
+  "hazard in month 8": 0.07137505959272628,
+  "usual hazard": 0.0018358717487205237,
+  "cox p": 0.013053105345904535,
+  "bayes": {
+   "a": 144.26568416619907,
+   "b": 95.38230526775897,
+   "members": 9456,
+   "asleep": 241,
+   "error counted": 0.04139200272607632,
+   "error bayes": 0.022024575578577198,
+   "error everybody the same": 0.02205037053834937,
+   "error of pure luck": 0.018205972006799524,
+   "correlation of both years": 0.03582287040606344
+  },
+  "auc rfm": 0.5631867042466614,
+  "auc clock": 0.7531114396746088,
+  "photo members": 13427,
+  "photo left": 0.026141356967304685
+ },
+ "campaign": {
+  "customers": 11896,
+  "asked": 0.7573974445191661,
+  "effect": 0.0023193712607957814,
+  "error": 0.0039644922149332075,
+  "without": 0.036382536382536385,
+  "with": 0.03362930077691454,
+  "grid": {
+   "average": -0.0001520668571835702,
+   "spread": 0.007943841541646455,
+   "kept": 0.26443399574893267
+  },
+  "machine against risk": [
+   -0.020957056435973783,
+   -0.23348671978618768,
+   0.14976053444063642
+  ]
+ },
+ "psi": {
+  "median": 0.9223158701416287,
+  "mean": 0.9289292950048187,
+  "low": 0.7414354452347364,
+  "high": 1.155854332974349,
+  "helps at all": 0.76267,
+  "helps as much as hoped": 0.1021,
+  "called": 9010,
+  "called and left": 303,
+  "not called": 2886,
+  "not called and left": 105
+ },
+ "shop_womens": {
+  "customers": 42693,
+  "asked": 0.5009486332654065,
+  "effect": 0.04525975961293037,
+  "error": 0.003194550357138741,
+  "without": 0.10616727682343002,
+  "with": 0.151400383410483,
+  "grid": {
+   "average": 0.04745014736809338,
+   "spread": 0.03166092845064974,
+   "kept": 0.8718841240627344
+  },
+  "machine against risk": [
+   0.6741813393778396,
+   0.46587537213008706,
+   0.898447854804977
+  ],
+  "angle": 74.93325439395281,
+  "alike": 0.10696734710262477
+ },
+ "shop_mens": {
+  "customers": 42613,
+  "asked": 0.5000117335085538,
+  "effect": 0.07606557205718426,
+  "error": 0.00333919145300405,
+  "without": 0.10616727682343002,
+  "with": 0.18275684047496127,
+  "grid": {
+   "average": 0.07404512430839402,
+   "spread": 0.009866130336023548,
+   "kept": 0.41539886450753843
+  },
+  "machine against risk": [
+   0.5616467549066995,
+   0.24919082361629163,
+   0.8691782813570994
+  ],
+  "angle": 49.01964813669916,
+  "alike": 0.4485949938254869
+ },
+ "tuning": {
+  "Boosted Cox": {
+   "tries": 12,
+   "best": 0.6290303035997785,
+   "by hand": 0.6293477032274318,
+   "settings": {
+    "depth": 6,
+    "eta": 0.04094,
+    "child": 22.66744,
+    "rows": 0.8214,
+    "columns": 0.8973,
+    "ridge": 38.48787,
+    "trees": 659
+   }
+  },
+  "Boosted trees (XGBoost)": {
+   "tries": 12,
+   "best": 0.6289938886960348,
+   "by hand": 0.6291876236597697,
+   "settings": {
+    "max_depth": 6,
+    "learning_rate": 0.04094,
+    "min_child_weight": 22.66744,
+    "subsample": 0.8214,
+    "colsample_bytree": 0.8973,
+    "reg_lambda": 38.48787,
+    "n_estimators": 659
+   }
+  },
+  "Cox with the feature machine": {
+   "tries": 12,
+   "best": 0.6346369512453515,
+   "by hand": 0.6347090230700367,
+   "settings": {
+    "width": 0.63484,
+    "ridge": 0.27418,
+    "line": 1.01735,
+    "rounds": 2
+   }
+  }
+ },
+ "platt": {
+  "slope": 0.9263665600789966,
+  "level": 0.002344156546081869
+ },
+ "hazard": {
+  "middle customer": 0.020257916743595786,
+  "average chance": 0.020735526292069498,
+  "typical doubt": 0.3022609178995411,
+  "quantiles": {
+   "1%": 0.0024660314266580293,
+   "10%": 0.005477002246174087,
+   "50%": 0.015648491544195064,
+   "90%": 0.041291072157319954,
+   "99%": 0.10145323433805789
+  }
+ },
+ "cuts as hoped": {
+  "f2": 0.03154363499009085,
+  "profit": 0.10613225599380012
+ },
+ "cuts as measured": {
+  "f2": 0.03154363499009085,
+  "profit": 0.4278899753687741
+ },
+ "programme with offers as good as hoped": {
+  "asked in a month": 0.01566,
+  "cost in a year": 68927.81072028875,
+  "saved on average": -17525.196683856262,
+  "comes in after the year": 53861.50195942414
+ },
+ "programme with offers as good as measured": {
+  "asked in a month": 0.00064,
+  "cost in a year": 2492.99585782189,
+  "saved on average": -705.857021638961,
+  "comes in after the year": 1620.8990355644369
+ },
+ "portfolio": {
+  "customers": 100000,
+  "years": 10000,
+  "margin of a year": 26045875.485771775,
+  "weather": 0.25
+ },
+ "plan": {
+  "leave without offer": 0.05734011345802992,
+  "leave with offer": 0.04614135228287952,
+  "psi": 0.8,
+  "people in each group": 6138,
+  "months": 1,
+  "power with half as many": 0.5084423450208831,
+  "for an effect as measured": 52228,
+  "earned by a perfect offer": 57538.40735438805,
+  "spent": 7935.178500223059,
+  "psi where it breaks even": 0.8620890138416752,
+  "chance that it earns": 0.27548
+ }
+}

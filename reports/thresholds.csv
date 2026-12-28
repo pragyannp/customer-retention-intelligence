@@ -1,0 +1,15 @@
+rule,contacted,leavers reached,F2,earns,offer,psi
+Contact nobody,0,0,0,0,as hoped,0.8
+Contact everybody,1,1,0.0925926,-396984,as hoped,0.8
+Cut at one half,0,0,0,0,as hoped,0.8
+The riskiest tenth,0.0999563,0.266848,0.148285,-24179.8,as hoped,0.8
+Cut with the best F2,0.164369,0.369149,0.151062,-45527.8,as hoped,0.8
+One cut that earned most,0.00485722,0.0339992,0.0400664,154.388,as hoped,0.8
+The rule from the costs,0.0158704,0.0455004,0.0474603,3572.5,as hoped,0.8
+Contact nobody,0,0,0,0,as measured,0.928929
+Contact everybody,1,1,0.0925926,-463393,as measured,0.928929
+Cut at one half,0,0,0,0,as measured,0.928929
+The riskiest tenth,0.0999563,0.266848,0.148285,-40810.6,as measured,0.928929
+Cut with the best F2,0.164369,0.369149,0.151062,-69158.6,as measured,0.928929
+One cut that earned most,2.01776e-06,0.000100888,0.000126107,-0.692531,as measured,0.928929
+The rule from the costs,0.00073046,0.0025222,0.00312422,30.2418,as measured,0.928929

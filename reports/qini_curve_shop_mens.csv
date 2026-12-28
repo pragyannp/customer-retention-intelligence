@@ -1,0 +1,708 @@
+model,share,gained
+Causal feature machine,0,0
+Causal feature machine,0.01,0.00123056
+Causal feature machine,0.02,0.00178056
+Causal feature machine,0.03,0.00382764
+Causal feature machine,0.04,0.00538129
+Causal feature machine,0.05,0.00725389
+Causal feature machine,0.06,0.00832533
+Causal feature machine,0.07,0.00950498
+Causal feature machine,0.08,0.0101561
+Causal feature machine,0.09,0.0115225
+Causal feature machine,0.1,0.0130781
+Causal feature machine,0.11,0.0136914
+Causal feature machine,0.12,0.0146555
+Causal feature machine,0.13,0.0148389
+Causal feature machine,0.14,0.0156792
+Causal feature machine,0.15,0.0163701
+Causal feature machine,0.16,0.0171729
+Causal feature machine,0.17,0.0181679
+Causal feature machine,0.18,0.0186736
+Causal feature machine,0.19,0.0197511
+Causal feature machine,0.2,0.0200295
+Causal feature machine,0.21,0.0202863
+Causal feature machine,0.22,0.0209132
+Causal feature machine,0.23,0.021248
+Causal feature machine,0.24,0.0218919
+Causal feature machine,0.25,0.0227551
+Causal feature machine,0.26,0.023042
+Causal feature machine,0.27,0.0232067
+Causal feature machine,0.28,0.0235694
+Causal feature machine,0.29,0.0241927
+Causal feature machine,0.3,0.0253427
+Causal feature machine,0.31,0.0261691
+Causal feature machine,0.32,0.0268444
+Causal feature machine,0.33,0.0269138
+Causal feature machine,0.34,0.0273062
+Causal feature machine,0.35,0.0284814
+Causal feature machine,0.36,0.029265
+Causal feature machine,0.37,0.0303618
+Causal feature machine,0.38,0.0311097
+Causal feature machine,0.39,0.0317211
+Causal feature machine,0.4,0.0324013
+Causal feature machine,0.41,0.0328084
+Causal feature machine,0.42,0.0332501
+Causal feature machine,0.43,0.0338836
+Causal feature machine,0.44,0.0342822
+Causal feature machine,0.45,0.0351195
+Causal feature machine,0.46,0.0358902
+Causal feature machine,0.47,0.0363457
+Causal feature machine,0.48,0.0373241
+Causal feature machine,0.49,0.0377858
+Causal feature machine,0.5,0.0390396
+Causal feature machine,0.51,0.0403894
+Causal feature machine,0.52,0.0414705
+Causal feature machine,0.53,0.0424409
+Causal feature machine,0.54,0.0429746
+Causal feature machine,0.55,0.0433957
+Causal feature machine,0.56,0.0432405
+Causal feature machine,0.57,0.0438881
+Causal feature machine,0.58,0.0454238
+Causal feature machine,0.59,0.0464202
+Causal feature machine,0.6,0.0470315
+Causal feature machine,0.61,0.0478705
+Causal feature machine,0.62,0.0487836
+Causal feature machine,0.63,0.0495506
+Causal feature machine,0.64,0.050164
+Causal feature machine,0.65,0.0504822
+Causal feature machine,0.66,0.0509844
+Causal feature machine,0.67,0.0514629
+Causal feature machine,0.68,0.0520365
+Causal feature machine,0.69,0.0523929
+Causal feature machine,0.7,0.0535023
+Causal feature machine,0.71,0.0547609
+Causal feature machine,0.72,0.0549966
+Causal feature machine,0.73,0.0563554
+Causal feature machine,0.74,0.0569587
+Causal feature machine,0.75,0.0571626
+Causal feature machine,0.76,0.0581099
+Causal feature machine,0.77,0.0588003
+Causal feature machine,0.78,0.0596712
+Causal feature machine,0.79,0.0604041
+Causal feature machine,0.8,0.0610616
+Causal feature machine,0.81,0.0617763
+Causal feature machine,0.82,0.0626307
+Causal feature machine,0.83,0.0631687
+Causal feature machine,0.84,0.0640204
+Causal feature machine,0.85,0.0648464
+Causal feature machine,0.86,0.0652824
+Causal feature machine,0.87,0.0661162
+Causal feature machine,0.88,0.066245
+Causal feature machine,0.89,0.0671529
+Causal feature machine,0.9,0.0676895
+Causal feature machine,0.91,0.0683787
+Causal feature machine,0.92,0.0694639
+Causal feature machine,0.93,0.0704955
+Causal feature machine,0.94,0.0712333
+Causal feature machine,0.95,0.0721356
+Causal feature machine,0.96,0.0729212
+Causal feature machine,0.97,0.0735044
+Causal feature machine,0.98,0.0741715
+Causal feature machine,0.99,0.0750159
+Causal feature machine,1,0.0760656
+Straight line (R-learner),0,0
+Straight line (R-learner),0.01,0.000421131
+Straight line (R-learner),0.02,0.00204299
+Straight line (R-learner),0.03,0.00398744
+Straight line (R-learner),0.04,0.00535115
+Straight line (R-learner),0.05,0.00679616
+Straight line (R-learner),0.06,0.00838614
+Straight line (R-learner),0.07,0.00944242
+Straight line (R-learner),0.08,0.0107272
+Straight line (R-learner),0.09,0.0117599
+Straight line (R-learner),0.1,0.0133423
+Straight line (R-learner),0.11,0.0141185
+Straight line (R-learner),0.12,0.0144518
+Straight line (R-learner),0.13,0.0139405
+Straight line (R-learner),0.14,0.014484
+Straight line (R-learner),0.15,0.0154562
+Straight line (R-learner),0.16,0.0159474
+Straight line (R-learner),0.17,0.0165273
+Straight line (R-learner),0.18,0.0176011
+Straight line (R-learner),0.19,0.0187094
+Straight line (R-learner),0.2,0.0193211
+Straight line (R-learner),0.21,0.0198005
+Straight line (R-learner),0.22,0.0203076
+Straight line (R-learner),0.23,0.0206459
+Straight line (R-learner),0.24,0.0210751
+Straight line (R-learner),0.25,0.0215799
+Straight line (R-learner),0.26,0.0220719
+Straight line (R-learner),0.27,0.0228654
+Straight line (R-learner),0.28,0.0238993
+Straight line (R-learner),0.29,0.0248638
+Straight line (R-learner),0.3,0.0253599
+Straight line (R-learner),0.31,0.0257495
+Straight line (R-learner),0.32,0.0269441
+Straight line (R-learner),0.33,0.0278443
+Straight line (R-learner),0.34,0.0283399
+Straight line (R-learner),0.35,0.0292885
+Straight line (R-learner),0.36,0.0299233
+Straight line (R-learner),0.37,0.031009
+Straight line (R-learner),0.38,0.0319562
+Straight line (R-learner),0.39,0.0331242
+Straight line (R-learner),0.4,0.0332123
+Straight line (R-learner),0.41,0.0331803
+Straight line (R-learner),0.42,0.0339324
+Straight line (R-learner),0.43,0.0342811
+Straight line (R-learner),0.44,0.0353199
+Straight line (R-learner),0.45,0.0357137
+Straight line (R-learner),0.46,0.0365216
+Straight line (R-learner),0.47,0.0374497
+Straight line (R-learner),0.48,0.0380957
+Straight line (R-learner),0.49,0.0386629
+Straight line (R-learner),0.5,0.0389942
+Straight line (R-learner),0.51,0.040221
+Straight line (R-learner),0.52,0.0412646
+Straight line (R-learner),0.53,0.0419121
+Straight line (R-learner),0.54,0.0425579
+Straight line (R-learner),0.55,0.0431094
+Straight line (R-learner),0.56,0.0437772
+Straight line (R-learner),0.57,0.0444192
+Straight line (R-learner),0.58,0.0451988
+Straight line (R-learner),0.59,0.0466516
+Straight line (R-learner),0.6,0.0479634
+Straight line (R-learner),0.61,0.0490922
+Straight line (R-learner),0.62,0.0492972
+Straight line (R-learner),0.63,0.0504295
+Straight line (R-learner),0.64,0.0510783
+Straight line (R-learner),0.65,0.0516958
+Straight line (R-learner),0.66,0.0528158
+Straight line (R-learner),0.67,0.0536799
+Straight line (R-learner),0.68,0.0544581
+Straight line (R-learner),0.69,0.0547943
+Straight line (R-learner),0.7,0.055014
+Straight line (R-learner),0.71,0.0556628
+Straight line (R-learner),0.72,0.0564119
+Straight line (R-learner),0.73,0.0563653
+Straight line (R-learner),0.74,0.0567052
+Straight line (R-learner),0.75,0.057407
+Straight line (R-learner),0.76,0.0580338
+Straight line (R-learner),0.77,0.0588861
+Straight line (R-learner),0.78,0.0594818
+Straight line (R-learner),0.79,0.059678
+Straight line (R-learner),0.8,0.0598553
+Straight line (R-learner),0.81,0.0604309
+Straight line (R-learner),0.82,0.0612955
+Straight line (R-learner),0.83,0.0624029
+Straight line (R-learner),0.84,0.0631516
+Straight line (R-learner),0.85,0.0639873
+Straight line (R-learner),0.86,0.064786
+Straight line (R-learner),0.87,0.0655436
+Straight line (R-learner),0.88,0.0664025
+Straight line (R-learner),0.89,0.0672411
+Straight line (R-learner),0.9,0.0680151
+Straight line (R-learner),0.91,0.0687932
+Straight line (R-learner),0.92,0.0698025
+Straight line (R-learner),0.93,0.0704645
+Straight line (R-learner),0.94,0.0710054
+Straight line (R-learner),0.95,0.0715974
+Straight line (R-learner),0.96,0.0723866
+Straight line (R-learner),0.97,0.0733088
+Straight line (R-learner),0.98,0.0743491
+Straight line (R-learner),0.99,0.0754998
+Straight line (R-learner),1,0.0760656
+Two boosted models (T-learner),0,0
+Two boosted models (T-learner),0.01,0.00166613
+Two boosted models (T-learner),0.02,0.00198635
+Two boosted models (T-learner),0.03,0.00344264
+Two boosted models (T-learner),0.04,0.00424037
+Two boosted models (T-learner),0.05,0.00578309
+Two boosted models (T-learner),0.06,0.00663549
+Two boosted models (T-learner),0.07,0.00787455
+Two boosted models (T-learner),0.08,0.0086717
+Two boosted models (T-learner),0.09,0.00907881
+Two boosted models (T-learner),0.1,0.0102194
+Two boosted models (T-learner),0.11,0.0110524
+Two boosted models (T-learner),0.12,0.0124148
+Two boosted models (T-learner),0.13,0.0130771
+Two boosted models (T-learner),0.14,0.0143772
+Two boosted models (T-learner),0.15,0.0147829
+Two boosted models (T-learner),0.16,0.0156774
+Two boosted models (T-learner),0.17,0.0164404
+Two boosted models (T-learner),0.18,0.0175124
+Two boosted models (T-learner),0.19,0.0186206
+Two boosted models (T-learner),0.2,0.0189071
+Two boosted models (T-learner),0.21,0.0192419
+Two boosted models (T-learner),0.22,0.0193771
+Two boosted models (T-learner),0.23,0.0197399
+Two boosted models (T-learner),0.24,0.0207297
+Two boosted models (T-learner),0.25,0.02162
+Two boosted models (T-learner),0.26,0.0220341
+Two boosted models (T-learner),0.27,0.0231348
+Two boosted models (T-learner),0.28,0.0237363
+Two boosted models (T-learner),0.29,0.0247947
+Two boosted models (T-learner),0.3,0.0252128
+Two boosted models (T-learner),0.31,0.0254427
+Two boosted models (T-learner),0.32,0.026106
+Two boosted models (T-learner),0.33,0.0268885
+Two boosted models (T-learner),0.34,0.0277274
+Two boosted models (T-learner),0.35,0.0288419
+Two boosted models (T-learner),0.36,0.0292488
+Two boosted models (T-learner),0.37,0.0300801
+Two boosted models (T-learner),0.38,0.0307106
+Two boosted models (T-learner),0.39,0.0313879
+Two boosted models (T-learner),0.4,0.0321593
+Two boosted models (T-learner),0.41,0.0327093
+Two boosted models (T-learner),0.42,0.0336914
+Two boosted models (T-learner),0.43,0.0340246
+Two boosted models (T-learner),0.44,0.0345275
+Two boosted models (T-learner),0.45,0.0348797
+Two boosted models (T-learner),0.46,0.0355135
+Two boosted models (T-learner),0.47,0.0360763
+Two boosted models (T-learner),0.48,0.0367026
+Two boosted models (T-learner),0.49,0.0376619
+Two boosted models (T-learner),0.5,0.0381211
+Two boosted models (T-learner),0.51,0.0388647
+Two boosted models (T-learner),0.52,0.0391835
+Two boosted models (T-learner),0.53,0.0401943
+Two boosted models (T-learner),0.54,0.040973
+Two boosted models (T-learner),0.55,0.0415009
+Two boosted models (T-learner),0.56,0.0423628
+Two boosted models (T-learner),0.57,0.0435407
+Two boosted models (T-learner),0.58,0.044304
+Two boosted models (T-learner),0.59,0.0448396
+Two boosted models (T-learner),0.6,0.0455671
+Two boosted models (T-learner),0.61,0.0456152
+Two boosted models (T-learner),0.62,0.0466592
+Two boosted models (T-learner),0.63,0.0475166
+Two boosted models (T-learner),0.64,0.048235
+Two boosted models (T-learner),0.65,0.0489163
+Two boosted models (T-learner),0.66,0.0496032
+Two boosted models (T-learner),0.67,0.0509579
+Two boosted models (T-learner),0.68,0.0517045
+Two boosted models (T-learner),0.69,0.0528091
+Two boosted models (T-learner),0.7,0.0529441
+Two boosted models (T-learner),0.71,0.0541051
+Two boosted models (T-learner),0.72,0.0544469
+Two boosted models (T-learner),0.73,0.0550929
+Two boosted models (T-learner),0.74,0.0559994
+Two boosted models (T-learner),0.75,0.0562627
+Two boosted models (T-learner),0.76,0.0565947
+Two boosted models (T-learner),0.77,0.0573388
+Two boosted models (T-learner),0.78,0.0584365
+Two boosted models (T-learner),0.79,0.0587825
+Two boosted models (T-learner),0.8,0.0596384
+Two boosted models (T-learner),0.81,0.0605648
+Two boosted models (T-learner),0.82,0.0614858
+Two boosted models (T-learner),0.83,0.0623678
+Two boosted models (T-learner),0.84,0.0631131
+Two boosted models (T-learner),0.85,0.0638112
+Two boosted models (T-learner),0.86,0.0645339
+Two boosted models (T-learner),0.87,0.0650507
+Two boosted models (T-learner),0.88,0.065499
+Two boosted models (T-learner),0.89,0.0665193
+Two boosted models (T-learner),0.9,0.0671868
+Two boosted models (T-learner),0.91,0.0678733
+Two boosted models (T-learner),0.92,0.0684712
+Two boosted models (T-learner),0.93,0.0691411
+Two boosted models (T-learner),0.94,0.0698384
+Two boosted models (T-learner),0.95,0.0711127
+Two boosted models (T-learner),0.96,0.0722596
+Two boosted models (T-learner),0.97,0.0728448
+Two boosted models (T-learner),0.98,0.0735582
+Two boosted models (T-learner),0.99,0.074533
+Two boosted models (T-learner),1,0.0760656
+Crossed boosted models (X-learner),0,0
+Crossed boosted models (X-learner),0.01,0.000979732
+Crossed boosted models (X-learner),0.02,0.00242979
+Crossed boosted models (X-learner),0.03,0.00437643
+Crossed boosted models (X-learner),0.04,0.00556477
+Crossed boosted models (X-learner),0.05,0.00690086
+Crossed boosted models (X-learner),0.06,0.00877622
+Crossed boosted models (X-learner),0.07,0.00975896
+Crossed boosted models (X-learner),0.08,0.0106292
+Crossed boosted models (X-learner),0.09,0.0120125
+Crossed boosted models (X-learner),0.1,0.0127203
+Crossed boosted models (X-learner),0.11,0.0141074
+Crossed boosted models (X-learner),0.12,0.0142734
+Crossed boosted models (X-learner),0.13,0.0143753
+Crossed boosted models (X-learner),0.14,0.0154939
+Crossed boosted models (X-learner),0.15,0.0155485
+Crossed boosted models (X-learner),0.16,0.0160044
+Crossed boosted models (X-learner),0.17,0.0168738
+Crossed boosted models (X-learner),0.18,0.0172902
+Crossed boosted models (X-learner),0.19,0.0178225
+Crossed boosted models (X-learner),0.2,0.0190042
+Crossed boosted models (X-learner),0.21,0.0195043
+Crossed boosted models (X-learner),0.22,0.0197985
+Crossed boosted models (X-learner),0.23,0.0202094
+Crossed boosted models (X-learner),0.24,0.020553
+Crossed boosted models (X-learner),0.25,0.0211543
+Crossed boosted models (X-learner),0.26,0.0219176
+Crossed boosted models (X-learner),0.27,0.0224579
+Crossed boosted models (X-learner),0.28,0.0225086
+Crossed boosted models (X-learner),0.29,0.0235969
+Crossed boosted models (X-learner),0.3,0.0241533
+Crossed boosted models (X-learner),0.31,0.0250466
+Crossed boosted models (X-learner),0.32,0.0262908
+Crossed boosted models (X-learner),0.33,0.0269029
+Crossed boosted models (X-learner),0.34,0.0273959
+Crossed boosted models (X-learner),0.35,0.0288728
+Crossed boosted models (X-learner),0.36,0.0298995
+Crossed boosted models (X-learner),0.37,0.0308118
+Crossed boosted models (X-learner),0.38,0.0319391
+Crossed boosted models (X-learner),0.39,0.0327919
+Crossed boosted models (X-learner),0.4,0.0340588
+Crossed boosted models (X-learner),0.41,0.0346857
+Crossed boosted models (X-learner),0.42,0.0350565
+Crossed boosted models (X-learner),0.43,0.0358257
+Crossed boosted models (X-learner),0.44,0.0360038
+Crossed boosted models (X-learner),0.45,0.0364574
+Crossed boosted models (X-learner),0.46,0.0372032
+Crossed boosted models (X-learner),0.47,0.0377326
+Crossed boosted models (X-learner),0.48,0.0382564
+Crossed boosted models (X-learner),0.49,0.0389391
+Crossed boosted models (X-learner),0.5,0.0393698
+Crossed boosted models (X-learner),0.51,0.0397874
+Crossed boosted models (X-learner),0.52,0.0407703
+Crossed boosted models (X-learner),0.53,0.0413763
+Crossed boosted models (X-learner),0.54,0.0423452
+Crossed boosted models (X-learner),0.55,0.0428404
+Crossed boosted models (X-learner),0.56,0.0440153
+Crossed boosted models (X-learner),0.57,0.0451106
+Crossed boosted models (X-learner),0.58,0.045621
+Crossed boosted models (X-learner),0.59,0.0461293
+Crossed boosted models (X-learner),0.6,0.0468947
+Crossed boosted models (X-learner),0.61,0.0480594
+Crossed boosted models (X-learner),0.62,0.0487006
+Crossed boosted models (X-learner),0.63,0.0491282
+Crossed boosted models (X-learner),0.64,0.0495651
+Crossed boosted models (X-learner),0.65,0.0506962
+Crossed boosted models (X-learner),0.66,0.0508873
+Crossed boosted models (X-learner),0.67,0.0512181
+Crossed boosted models (X-learner),0.68,0.0522311
+Crossed boosted models (X-learner),0.69,0.0528175
+Crossed boosted models (X-learner),0.7,0.0531879
+Crossed boosted models (X-learner),0.71,0.053954
+Crossed boosted models (X-learner),0.72,0.0547693
+Crossed boosted models (X-learner),0.73,0.0556009
+Crossed boosted models (X-learner),0.74,0.0559127
+Crossed boosted models (X-learner),0.75,0.056326
+Crossed boosted models (X-learner),0.76,0.0570441
+Crossed boosted models (X-learner),0.77,0.0577813
+Crossed boosted models (X-learner),0.78,0.0582022
+Crossed boosted models (X-learner),0.79,0.0584986
+Crossed boosted models (X-learner),0.8,0.0593
+Crossed boosted models (X-learner),0.81,0.060649
+Crossed boosted models (X-learner),0.82,0.0615639
+Crossed boosted models (X-learner),0.83,0.0621249
+Crossed boosted models (X-learner),0.84,0.0631916
+Crossed boosted models (X-learner),0.85,0.0641687
+Crossed boosted models (X-learner),0.86,0.0652853
+Crossed boosted models (X-learner),0.87,0.0659597
+Crossed boosted models (X-learner),0.88,0.0662993
+Crossed boosted models (X-learner),0.89,0.0665054
+Crossed boosted models (X-learner),0.9,0.0670449
+Crossed boosted models (X-learner),0.91,0.0682274
+Crossed boosted models (X-learner),0.92,0.0689591
+Crossed boosted models (X-learner),0.93,0.0699319
+Crossed boosted models (X-learner),0.94,0.0714203
+Crossed boosted models (X-learner),0.95,0.0720263
+Crossed boosted models (X-learner),0.96,0.0727497
+Crossed boosted models (X-learner),0.97,0.0731731
+Crossed boosted models (X-learner),0.98,0.0739336
+Crossed boosted models (X-learner),0.99,0.0746984
+Crossed boosted models (X-learner),1,0.0760656
+Causal forest (R-learner),0,0
+Causal forest (R-learner),0.01,0.000856205
+Causal forest (R-learner),0.02,0.00208651
+Causal forest (R-learner),0.03,0.00385051
+Causal forest (R-learner),0.04,0.00515104
+Causal forest (R-learner),0.05,0.00613685
+Causal forest (R-learner),0.06,0.00705363
+Causal forest (R-learner),0.07,0.00806627
+Causal forest (R-learner),0.08,0.00922213
+Causal forest (R-learner),0.09,0.010301
+Causal forest (R-learner),0.1,0.0111904
+Causal forest (R-learner),0.11,0.0115335
+Causal forest (R-learner),0.12,0.0121597
+Causal forest (R-learner),0.13,0.0128885
+Causal forest (R-learner),0.14,0.0132687
+Causal forest (R-learner),0.15,0.0139018
+Causal forest (R-learner),0.16,0.0148672
+Causal forest (R-learner),0.17,0.0154927
+Causal forest (R-learner),0.18,0.0164966
+Causal forest (R-learner),0.19,0.0175553
+Causal forest (R-learner),0.2,0.018172
+Causal forest (R-learner),0.21,0.0183772
+Causal forest (R-learner),0.22,0.019119
+Causal forest (R-learner),0.23,0.019707
+Causal forest (R-learner),0.24,0.020711
+Causal forest (R-learner),0.25,0.0210797
+Causal forest (R-learner),0.26,0.0219592
+Causal forest (R-learner),0.27,0.0231456
+Causal forest (R-learner),0.28,0.0237784
+Causal forest (R-learner),0.29,0.0235146
+Causal forest (R-learner),0.3,0.0245336
+Causal forest (R-learner),0.31,0.025647
+Causal forest (R-learner),0.32,0.0262733
+Causal forest (R-learner),0.33,0.0270062
+Causal forest (R-learner),0.34,0.0271393
+Causal forest (R-learner),0.35,0.0284532
+Causal forest (R-learner),0.36,0.0287694
+Causal forest (R-learner),0.37,0.0293671
+Causal forest (R-learner),0.38,0.0301623
+Causal forest (R-learner),0.39,0.0303962
+Causal forest (R-learner),0.4,0.0314264
+Causal forest (R-learner),0.41,0.0317331
+Causal forest (R-learner),0.42,0.0325889
+Causal forest (R-learner),0.43,0.0334283
+Causal forest (R-learner),0.44,0.0346331
+Causal forest (R-learner),0.45,0.0351348
+Causal forest (R-learner),0.46,0.0361032
+Causal forest (R-learner),0.47,0.0369289
+Causal forest (R-learner),0.48,0.0371666
+Causal forest (R-learner),0.49,0.0376221
+Causal forest (R-learner),0.5,0.0382803
+Causal forest (R-learner),0.51,0.038651
+Causal forest (R-learner),0.52,0.0392255
+Causal forest (R-learner),0.53,0.0396836
+Causal forest (R-learner),0.54,0.0405482
+Causal forest (R-learner),0.55,0.0408375
+Causal forest (R-learner),0.56,0.0416942
+Causal forest (R-learner),0.57,0.0419444
+Causal forest (R-learner),0.58,0.0427776
+Causal forest (R-learner),0.59,0.044103
+Causal forest (R-learner),0.6,0.0444744
+Causal forest (R-learner),0.61,0.0455127
+Causal forest (R-learner),0.62,0.0463792
+Causal forest (R-learner),0.63,0.0471942
+Causal forest (R-learner),0.64,0.0479021
+Causal forest (R-learner),0.65,0.0486781
+Causal forest (R-learner),0.66,0.0496307
+Causal forest (R-learner),0.67,0.0499503
+Causal forest (R-learner),0.68,0.0513488
+Causal forest (R-learner),0.69,0.0519978
+Causal forest (R-learner),0.7,0.0527158
+Causal forest (R-learner),0.71,0.0531895
+Causal forest (R-learner),0.72,0.0538358
+Causal forest (R-learner),0.73,0.0550894
+Causal forest (R-learner),0.74,0.0564322
+Causal forest (R-learner),0.75,0.0570022
+Causal forest (R-learner),0.76,0.0578162
+Causal forest (R-learner),0.77,0.0591938
+Causal forest (R-learner),0.78,0.0606291
+Causal forest (R-learner),0.79,0.0610438
+Causal forest (R-learner),0.8,0.0618981
+Causal forest (R-learner),0.81,0.0629435
+Causal forest (R-learner),0.82,0.063024
+Causal forest (R-learner),0.83,0.0636428
+Causal forest (R-learner),0.84,0.064377
+Causal forest (R-learner),0.85,0.0654969
+Causal forest (R-learner),0.86,0.0660373
+Causal forest (R-learner),0.87,0.0659741
+Causal forest (R-learner),0.88,0.0664676
+Causal forest (R-learner),0.89,0.0673413
+Causal forest (R-learner),0.9,0.0682091
+Causal forest (R-learner),0.91,0.0688439
+Causal forest (R-learner),0.92,0.0691868
+Causal forest (R-learner),0.93,0.0693916
+Causal forest (R-learner),0.94,0.0700003
+Causal forest (R-learner),0.95,0.0711753
+Causal forest (R-learner),0.96,0.0723488
+Causal forest (R-learner),0.97,0.0734404
+Causal forest (R-learner),0.98,0.0742934
+Causal forest (R-learner),0.99,0.0750249
+Causal forest (R-learner),1,0.0760656
+Qini-based uplift regression,0,0
+Qini-based uplift regression,0.01,0.00174357
+Qini-based uplift regression,0.02,0.00292913
+Qini-based uplift regression,0.03,0.00483895
+Qini-based uplift regression,0.04,0.00585075
+Qini-based uplift regression,0.05,0.00685363
+Qini-based uplift regression,0.06,0.00763919
+Qini-based uplift regression,0.07,0.0081575
+Qini-based uplift regression,0.08,0.00918502
+Qini-based uplift regression,0.09,0.00986227
+Qini-based uplift regression,0.1,0.0110353
+Qini-based uplift regression,0.11,0.0114189
+Qini-based uplift regression,0.12,0.0126451
+Qini-based uplift regression,0.13,0.0132513
+Qini-based uplift regression,0.14,0.0141047
+Qini-based uplift regression,0.15,0.0155577
+Qini-based uplift regression,0.16,0.0164368
+Qini-based uplift regression,0.17,0.0176675
+Qini-based uplift regression,0.18,0.0176241
+Qini-based uplift regression,0.19,0.0191576
+Qini-based uplift regression,0.2,0.0199168
+Qini-based uplift regression,0.21,0.0211901
+Qini-based uplift regression,0.22,0.0212787
+Qini-based uplift regression,0.23,0.0213328
+Qini-based uplift regression,0.24,0.0220015
+Qini-based uplift regression,0.25,0.0228734
+Qini-based uplift regression,0.26,0.0232879
+Qini-based uplift regression,0.27,0.0242886
+Qini-based uplift regression,0.28,0.0254168
+Qini-based uplift regression,0.29,0.0259984
+Qini-based uplift regression,0.3,0.026711
+Qini-based uplift regression,0.31,0.0272965
+Qini-based uplift regression,0.32,0.0278312
+Qini-based uplift regression,0.33,0.0287267
+Qini-based uplift regression,0.34,0.0294608
+Qini-based uplift regression,0.35,0.0303993
+Qini-based uplift regression,0.36,0.0315536
+Qini-based uplift regression,0.37,0.0324491
+Qini-based uplift regression,0.38,0.0331119
+Qini-based uplift regression,0.39,0.0335279
+Qini-based uplift regression,0.4,0.0344987
+Qini-based uplift regression,0.41,0.0355377
+Qini-based uplift regression,0.42,0.036256
+Qini-based uplift regression,0.43,0.0377266
+Qini-based uplift regression,0.44,0.0386613
+Qini-based uplift regression,0.45,0.0393743
+Qini-based uplift regression,0.46,0.0392585
+Qini-based uplift regression,0.47,0.0404009
+Qini-based uplift regression,0.48,0.0412201
+Qini-based uplift regression,0.49,0.0418008
+Qini-based uplift regression,0.5,0.0425125
+Qini-based uplift regression,0.51,0.0434568
+Qini-based uplift regression,0.52,0.0440584
+Qini-based uplift regression,0.53,0.0447394
+Qini-based uplift regression,0.54,0.0451755
+Qini-based uplift regression,0.55,0.0461813
+Qini-based uplift regression,0.56,0.0467992
+Qini-based uplift regression,0.57,0.0477135
+Qini-based uplift regression,0.58,0.0493282
+Qini-based uplift regression,0.59,0.0500671
+Qini-based uplift regression,0.6,0.0507896
+Qini-based uplift regression,0.61,0.051073
+Qini-based uplift regression,0.62,0.0519623
+Qini-based uplift regression,0.63,0.0522757
+Qini-based uplift regression,0.64,0.0532429
+Qini-based uplift regression,0.65,0.0536945
+Qini-based uplift regression,0.66,0.0541169
+Qini-based uplift regression,0.67,0.0549761
+Qini-based uplift regression,0.68,0.0553719
+Qini-based uplift regression,0.69,0.0565376
+Qini-based uplift regression,0.7,0.0570437
+Qini-based uplift regression,0.71,0.0572795
+Qini-based uplift regression,0.72,0.0576694
+Qini-based uplift regression,0.73,0.0590678
+Qini-based uplift regression,0.74,0.0597452
+Qini-based uplift regression,0.75,0.0604901
+Qini-based uplift regression,0.76,0.0610508
+Qini-based uplift regression,0.77,0.0617527
+Qini-based uplift regression,0.78,0.0623217
+Qini-based uplift regression,0.79,0.0629127
+Qini-based uplift regression,0.8,0.0631564
+Qini-based uplift regression,0.81,0.0637261
+Qini-based uplift regression,0.82,0.0642082
+Qini-based uplift regression,0.83,0.0649871
+Qini-based uplift regression,0.84,0.0657384
+Qini-based uplift regression,0.85,0.0662985
+Qini-based uplift regression,0.86,0.0666466
+Qini-based uplift regression,0.87,0.0672302
+Qini-based uplift regression,0.88,0.068055
+Qini-based uplift regression,0.89,0.0687678
+Qini-based uplift regression,0.9,0.0692672
+Qini-based uplift regression,0.91,0.0704347
+Qini-based uplift regression,0.92,0.070765
+Qini-based uplift regression,0.93,0.071417
+Qini-based uplift regression,0.94,0.0716692
+Qini-based uplift regression,0.95,0.0721921
+Qini-based uplift regression,0.96,0.0730623
+Qini-based uplift regression,0.97,0.0736608
+Qini-based uplift regression,0.98,0.0745045
+Qini-based uplift regression,0.99,0.0753552
+Qini-based uplift regression,1,0.0760656
+Risk alone,0,0
+Risk alone,0.01,0.000546393
+Risk alone,0.02,0.00120882
+Risk alone,0.03,0.00145063
+Risk alone,0.04,0.0018589
+Risk alone,0.05,0.00251036
+Risk alone,0.06,0.0030744
+Risk alone,0.07,0.00367772
+Risk alone,0.08,0.00427872
+Risk alone,0.09,0.00515378
+Risk alone,0.1,0.00570108
+Risk alone,0.11,0.00646004
+Risk alone,0.12,0.0073183
+Risk alone,0.13,0.00840336
+Risk alone,0.14,0.00846191
+Risk alone,0.15,0.00901984
+Risk alone,0.16,0.00952754
+Risk alone,0.17,0.0102939
+Risk alone,0.18,0.0108174
+Risk alone,0.19,0.0112137
+Risk alone,0.2,0.0115741
+Risk alone,0.21,0.0123059
+Risk alone,0.22,0.0126467
+Risk alone,0.23,0.0135181
+Risk alone,0.24,0.0145458
+Risk alone,0.25,0.0153746
+Risk alone,0.26,0.015491
+Risk alone,0.27,0.0163572
+Risk alone,0.28,0.0169978
+Risk alone,0.29,0.0176846
+Risk alone,0.3,0.0183324
+Risk alone,0.31,0.0191166
+Risk alone,0.32,0.0199291
+Risk alone,0.33,0.0208898
+Risk alone,0.34,0.0215801
+Risk alone,0.35,0.0226409
+Risk alone,0.36,0.0227542
+Risk alone,0.37,0.0238964
+Risk alone,0.38,0.0244536
+Risk alone,0.39,0.0248402
+Risk alone,0.4,0.0254687
+Risk alone,0.41,0.0258311
+Risk alone,0.42,0.0271285
+Risk alone,0.43,0.0277276
+Risk alone,0.44,0.028286
+Risk alone,0.45,0.0290164
+Risk alone,0.46,0.0296508
+Risk alone,0.47,0.0301217
+Risk alone,0.48,0.0304869
+Risk alone,0.49,0.0310244
+Risk alone,0.5,0.0320268
+Risk alone,0.51,0.0327325
+Risk alone,0.52,0.03363
+Risk alone,0.53,0.0344824
+Risk alone,0.54,0.0353275
+Risk alone,0.55,0.0363594
+Risk alone,0.56,0.0364871
+Risk alone,0.57,0.0370651
+Risk alone,0.58,0.0378521
+Risk alone,0.59,0.0383256
+Risk alone,0.6,0.0389068
+Risk alone,0.61,0.039956
+Risk alone,0.62,0.0411969
+Risk alone,0.63,0.0418794
+Risk alone,0.64,0.0431472
+Risk alone,0.65,0.0444569
+Risk alone,0.66,0.0451385
+Risk alone,0.67,0.0464207
+Risk alone,0.68,0.0473064
+Risk alone,0.69,0.0477074
+Risk alone,0.7,0.0482582
+Risk alone,0.71,0.0500425
+Risk alone,0.72,0.0508938
+Risk alone,0.73,0.0510209
+Risk alone,0.74,0.0518339
+Risk alone,0.75,0.0524902
+Risk alone,0.76,0.0526027
+Risk alone,0.77,0.0537992
+Risk alone,0.78,0.0542172
+Risk alone,0.79,0.0556829
+Risk alone,0.8,0.0574714
+Risk alone,0.81,0.0587736
+Risk alone,0.82,0.0597167
+Risk alone,0.83,0.0600493
+Risk alone,0.84,0.0600282
+Risk alone,0.85,0.0611765
+Risk alone,0.86,0.061548
+Risk alone,0.87,0.0628776
+Risk alone,0.88,0.0635183
+Risk alone,0.89,0.064657
+Risk alone,0.9,0.0653694
+Risk alone,0.91,0.0660565
+Risk alone,0.92,0.0676876
+Risk alone,0.93,0.0681308
+Risk alone,0.94,0.0698976
+Risk alone,0.95,0.0708745
+Risk alone,0.96,0.0719791
+Risk alone,0.97,0.0726636
+Risk alone,0.98,0.073774
+Risk alone,0.99,0.0753481
+Risk alone,1,0.0760656

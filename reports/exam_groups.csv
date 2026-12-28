@@ -1,0 +1,15 @@
+question,group,customers,auc,promised,real
+Age of the contract,6 to 9 months,2877,0.705112,0.325254,0.328815
+Age of the contract,10 to 13,4850,0.664379,0.575681,0.573814
+Age of the contract,14 to 24,7408,0.660912,0.511348,0.513364
+Age of the contract,25 to 36,3788,0.67438,0.497084,0.494192
+Age of the contract,over 36,1077,0.71968,0.472886,0.471681
+Age of the handset,under 6 months,3763,0.69775,0.421378,0.409779
+Age of the handset,6 to 9,4463,0.702152,0.381488,0.382926
+Age of the handset,10 to 13,4747,0.636695,0.58523,0.59427
+Age of the handset,14 to 24,5264,0.649786,0.533263,0.533435
+Age of the handset,over 24,1763,0.634467,0.586905,0.585366
+Bill,lowest quarter,5000,0.683315,0.522589,0.5236
+Bill,second,5032,0.722025,0.478749,0.481916
+Bill,third,4968,0.692216,0.489989,0.49215
+Bill,highest quarter,5000,0.654949,0.49037,0.4848
